@@ -8,7 +8,7 @@ Please read [Global](#Global) and the version you are running before asking a qu
 
 ## Global
 ### How do I download Autodesk Fusion 360 for free?
-[Follow this link for a free educational license](https://www.autodesk.com/products/fusion-360/students-teachers-educators).  <ins>You will have to confirm your enrollment at a school with a document of some sort</ins>.
+[Follow this link for a free educational license](https://www.autodesk.com/products/fusion-360/students-teachers-educators).  <ins>You may have to confirm your enrollment at a school with a document of some sort</ins>.
 
 ## Specific to v1.0.0
 ### How do I install the Library?
