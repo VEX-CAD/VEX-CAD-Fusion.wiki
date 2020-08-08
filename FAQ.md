@@ -58,6 +58,11 @@ To fix it, expand its group in the timeline and `Unsuppress` the `Split Body` fe
 
 ***
 
+### Why don't the inserts move with the HS 30T Sprocket?? 
+The part is missing a rigid group. To fix it, select the base component and use the `Ridgid Group` tool.
+
+***
+
 ### It’s not letting me drag new parts in?
 Before Fusion allows you to import any parts, you need to have a saved file. (do not open a part file from the library and try to import other parts inside of it)
 
