@@ -1,4 +1,3 @@
-![](https://lh4.googleusercontent.com/LleqIzAECaJQn2lqwoyRNu8XQAT549zrNVpm7w6-euFxGByvEWI2uIIUxSJ1Ov9l6fZmcQZRJEWGNA=w958-h927-rw)
 # This is the official FAQ page for the VEX Fusion Library made by VEX CAD.  If you aren’t in the community, [join the VEX CAD Discord](https://discord.gg/BKV3DJm)!
 
 Everything under [Global](#Global) can be used for the entire library.  Anything after that is <ins>**VERSION SPECIFIC**</ins>.
