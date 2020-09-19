@@ -67,6 +67,10 @@ Before Fusion allows you to import any parts, you need to have a saved file. (do
 
 ***
 
-
 ### I get an error when I try to mirror parts?
 Currently, the mirror tool does not work with parametric parts.
+
+***
+
+### Why do I get an `invalid argument index` error with when using the `Modify Part` tool?
+This is a harmless error that can be ignored. Fusion 360 version 2.0.8950 introduced a bug that causes it to try to preview the change before a part is selected.
