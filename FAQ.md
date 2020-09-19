@@ -25,7 +25,6 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 <summary><b>How do I install the Library?</b></summary>
 
 > [Download the Library](https://github.com/vexcad/fusion-library/releases/download/v1.0.0/fusion_parts_library_1_0_0.zip) here and follow [this video tutorial](https://youtu.be/ouXFKM68MGk).
-> Alternatively, you can find the latest release on our [GitHub](https://github.com/veQxcad/fusion-library/releases/latest).
 
 </details>
 <details>
@@ -33,7 +32,6 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 <summary><b>How do I install the add-in?</b></summary>
 
 > The add-in is not *needed* for the Library to work, but it is highly suggested for your ease of use. [Download the add-in](https://github.com/vexcad/fusion-library/releases/download/v1.0.0/fusion_addin_1_0_0.zip) here and follow [this written tutorial](https://tapnair.github.io/installation.html).
-> Alternatively, you can find the latest release on our [GitHub](https://github.com/vexcad/fusion-library/releases/latest).
 
 </details>
 <details>
