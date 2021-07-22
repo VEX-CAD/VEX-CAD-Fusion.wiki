@@ -1,4 +1,4 @@
-|[Discord](https://discord.gg/BKV3DJm)|[VEX Forum](https://www.vexforum.com/t/vex-cad-fusion-360-parts-library-release-log/83263)|[Latest Release](https://github.com/vexcad/fusion-library/releases/latest/)|
+|[Discord](https://discord.gg/BKV3DJm)|[BLRS Wiki](https://wiki.purduesigbots.com/hardware/vex-cad/fusion-360)|[Latest Release](https://github.com/vexcad/fusion-library/releases/latest/)|
 |---|---|---|
 
 Everything under [Global](#global) applies to versions of the library. Anything after that is [**VERSION SPECIFIC.**](#version-specific)
