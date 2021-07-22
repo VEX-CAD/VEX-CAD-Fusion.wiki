@@ -1,7 +1,7 @@
 |[Discord](https://discord.gg/BKV3DJm)|[VEX Forum](https://www.vexforum.com/t/vex-cad-fusion-360-parts-library-release-log/83263)|[Latest Release](https://github.com/vexcad/fusion-library/releases/latest/)|
 |---|---|---|
 
-Everything under [Global](https://www.notion.so/Fusion-FAQ-New-50903851749a4d308f128126521e5d60#88f55f5ca57044139eccaa2042288d9e) applies to versions of the library. Anything after that is [**VERSION SPECIFIC.**](#version-specific)
+Everything under [Global](#global) applies to versions of the library. Anything after that is [**VERSION SPECIFIC.**](#version-specific)
 
 Feel free to ask us questions in [#help](https://discord.com/channels/703422250212261939/703424254506565712) on the [VEX CAD Discord](https://discord.gg/BKV3DJm) after reading all [Global](#global) and [Version Specific](#version-specific) questions for the version you are using.
 
