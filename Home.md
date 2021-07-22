@@ -12,3 +12,12 @@ Feel free to ask us questions in [#help](https://discord.com/channels/7034222502
 #### [[Library v1.0.0 FAQ|1.0.0]] 
 
 ## **Global**
+
+
+<details>
+
+<summary><b>How do I download Autodesk Fusion 360 for free?</b></summary>
+
+> [Follow this link for a free educational license](https://www.autodesk.com/products/fusion-360/students-teachers-educators). You may have to confirm your enrollment at a school with a document of some sort.
+
+</details>
