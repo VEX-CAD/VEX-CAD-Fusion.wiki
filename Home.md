@@ -1,4 +1,4 @@
-|[Discord](https://discord.gg/BKV3DJm)|[BLRS Wiki](https://wiki.purduesigbots.com/hardware/vex-cad/fusion-360)|[Latest Release](https://github.com/vexcad/fusion-library/releases/latest/)|
+|[Discord](https://discord.gg/BKV3DJm)|[BLRS Wiki](https://wiki.purduesigbots.com/vex-cad/fusion-360)|[Latest Release](https://github.com/vexcad/fusion-library/releases/latest/)|
 |---|---|---|
 
 # VEX CAD Fusion FAQ
